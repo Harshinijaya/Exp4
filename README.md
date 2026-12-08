@@ -10,6 +10,7 @@ To develop the Hospital Management System using Star UML.
 
 3.Patients face difficulties in booking appointments, accessing their medical reports, and receiving timely notifications for tests or follow-ups.
 
+
 4.Hospital staff and doctors require a centralized platform to manage patient information, schedule consultations, prescribe medications, and track treatments efficiently.
 
 5.The system should integrate pharmacy management, billing, staff management, and inventory control to improve overall hospital workflow and resource utilization.
